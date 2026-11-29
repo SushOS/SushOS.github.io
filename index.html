@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sushant Ravva. Language in, motion out.</title>
+<meta name="description" content="Sushant Ravva builds robots that understand people: embodied AI research, a Unitree G1 humanoid on real hardware, and production machine learning at scale.">
+<meta name="author" content="Sushant Ravva">
+<meta name="theme-color" content="#0A0A0C">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Sushant Ravva. Language in, motion out.">
+<meta property="og:description" content="Robots that understand people: embodied AI research, a Unitree G1 humanoid on real hardware, and production machine learning at scale.">
+<meta property="og:site_name" content="Sushant Ravva">
+<meta property="og:locale" content="en_IN">
+<meta property="profile:first_name" content="Sushant">
+<meta property="profile:last_name" content="Ravva">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230A0A0C'/%3E%3Crect x='8' y='9' width='16' height='3.5' rx='1.75' fill='%237CC4FF'/%3E%3Ccircle cx='16' cy='21' r='3.5' fill='%23FFA94D'/%3E%3C/svg%3E">
+<script>(function(d){d.classList.add('js');if(matchMedia('(prefers-reduced-motion: no-preference)').matches&&innerHeight>=560)d.classList.add('motion')})(document.documentElement)</script>
+<link rel="stylesheet" href="styles.css">
+<script src="main.js" defer onerror="document.documentElement.classList.remove('motion')"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "#sushant-ravva",
+      "name": "Sushant Ravva",
+      "jobTitle": "Machine Learning & Robotics Engineer, Humanoid Robotics",
+      "worksFor": { "@type": "Organization", "name": "Skylark Labs" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Indian Institute of Technology Jodhpur" },
+      "email": "mailto:sushant.ravva@gmail.com",
+      "address": { "@type": "PostalAddress", "addressCountry": "IN" },
+      "knowsAbout": ["Computer vision", "Embodied AI", "Humanoid robotics"],
+      "sameAs": [
+        "https://github.com/SushOS",
+        "https://www.linkedin.com/in/sushant-ravva-40a3b0225/"
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "SleepWalk: A Three-Tier Benchmark for Stress-Testing Instruction-Guided Vision-Language Navigation",
+      "datePublished": "2026-05",
+      "identifier": "arXiv:2605.10376",
+      "url": "https://arxiv.org/abs/2605.10376",
+      "author": [
+        { "@type": "Person", "name": "Niyati Rawal" },
+        { "@id": "#sushant-ravva" },
+        { "@type": "Person", "name": "Shah Alam Abir" },
+        { "@type": "Person", "name": "Saksham Jain" },
+        { "@type": "Person", "name": "Aman Chadha" },
+        { "@type": "Person", "name": "Vinija Jain" },
+        { "@type": "Person", "name": "Suranjana Trivedy" },
+        { "@type": "Person", "name": "Amitava Das" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sentinel" aria-hidden="true"></div>
+
+<header class="site-head">
+  <nav class="nav" aria-label="Sections">
+    <a class="nav-name" href="#top">Sushant Ravva</a>
+    <ul class="nav-links" role="list">
+      <li><a href="#motion">Motion</a></li>
+      <li><a href="#sleepwalk">Benchmark</a></li>
+      <li><a href="#robot">Robot</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#badminton">Badminton</a></li>
+    </ul>
+    <a class="nav-mail" href="mailto:sushant.ravva@gmail.com"><span>Email</span></a>
+    <details class="menu">
+      <summary>Menu</summary>
+      <ul role="list">
+        <li><a href="#motion">Motion</a></li>
+        <li><a href="#sleepwalk">Benchmark</a></li>
+        <li><a href="#robot">Robot</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#badminton">Badminton</a></li>
+      </ul>
+    </details>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- 1. The film: hero, pinned sequence, PraMD facts -->
+<section class="film" id="top" aria-labelledby="hero-title">
+  <span id="motion" class="film-anchor"></span>
+  <div class="track">
+    <div class="stage">
+      <canvas class="stage-canvas" aria-hidden="true"></canvas>
+
+      <div class="hero">
+        <div class="hero-text">
+          <p class="eyebrow">Sushant Ravva</p>
+          <h1 id="hero-title"><span>Language in.</span> <span>Motion out.</span></h1>
+          <p class="lead">I build robots that understand people.</p>
+        </div>
+        <div class="hero-cta">
+          <p class="role small">Machine Learning &amp; Robotics Engineer, Humanoid Robotics, Skylark Labs. Computer vision, embodied AI, robotics. Based in India.</p>
+          <p class="btns">
+            <a class="btn btn-primary" href="#motion">Give it an instruction</a>
+            <a class="btn btn-ghost" href="https://arxiv.org/abs/2605.10376" rel="noopener">Read the SleepWalk paper</a>
+          </p>
+        </div>
+        <svg class="fig-static fig-k0" viewBox="0 0 200 420" aria-hidden="true" focusable="false"><path class="gl" d="M0 404.5H200"/><g class="rig" stroke-width="8"><path class="rf" d="M88 83.6L85.9 143.6L91.8 199.3M88 203.6L101.5 294.6L88 385.6L118 401.6"/><path class="rt" stroke-width="28" d="M80 206L80 86"/><path d="M80 206L80 86L80 70M80 86L82.1 146L91.8 201.1M80 206L93.5 297L80 388L110 404"/><g transform="translate(80 44) rotate(0)"><rect class="rh" x="-19" y="-26" width="38" height="52" rx="19" stroke-width="4.8"/><path class="rv" stroke-width="4.8" d="M0 -5.2H19"/></g><g class="rj"><circle cx="80" cy="206" r="6.4"/><circle cx="80" cy="86" r="6.4"/><circle cx="82.1" cy="146" r="6.4"/><circle cx="93.5" cy="297" r="6.4"/><circle cx="80" cy="388" r="6.4"/></g><circle class="rk" cx="91.8" cy="201.1" r="5.6"/></g></svg>
+      </div>
+
+      <div class="seq">
+        <a class="skip-seq" href="#pramd">Skip the sequence</a>
+        <div class="seq-head">
+          <h2 class="seq-title">From a sentence to a stride.</h2>
+          <p class="sentence" lang="hi"><span class="w j" data-g="1">दो</span> <span class="w tw" data-g="1"><span class="wt">कदम</span><span class="unk" aria-hidden="true"><i>unknown</i></span></span> <span class="w tw j" data-g="2"><span class="wt">आगे</span><span class="unk" aria-hidden="true"><i>unknown</i></span></span> <span class="w tw" data-g="2"><span class="wt">बढ़ो,</span><span class="unk" aria-hidden="true"><i>unknown</i></span></span> <span class="w" data-g="3">फिर</span> <span class="w tw j" data-g="4"><span class="wt">दायाँ</span><span class="unk" aria-hidden="true"><i>unknown</i></span></span> <span class="w j" data-g="4">हाथ</span> <span class="w tw" data-g="4"><span class="wt">उठाओ।</span><span class="unk" aria-hidden="true"><i>unknown</i></span></span></p>
+          <span class="sweep" aria-hidden="true"></span>
+          <p class="gloss">"Take two steps forward, then raise your right hand."</p>
+        </div>
+        <figure class="poster">
+          <svg viewBox="0 0 310 372" aria-hidden="true" focusable="false"><path class="gl" d="M0 344.5H340"/><path class="ex" d="M38 344H270.5M146 344V350M140 350H168.5M248 344V350M242 350H270.5M256.9 191.8L258.2 191.7L262.1 191.1L268.2 189.9L276.1 187.5L285.5 183.6L295.6 177.7L305.8 169.6L315.3 159.1L323.4 146.4L329.3 131.9L332.6 116.1L332.8 99.9L330.1 84L324.6 69.2L316.8 56.1L307.6 45.1L297.5 36.4L287.5 30L278.1 25.5L270.2 22.7L264 21.1L260.1 20.4L258.7 20.1"/><circle class="ex" cx="248" cy="354.5" r="3.6"/><g class="stamp" stroke-width="6"><path d="M50 103.7L48.4 148.7L52.8 190.4M50 193.7L60.1 261.9L50 330.2L72.5 342.2M44 195.5L44 105.5L44 93.5M44 105.5L45.6 150.5L52.9 191.8M44 195.5L54.1 263.7L44 332L66.5 344"/><g transform="translate(44 74) rotate(0)"><rect class="sh" x="-14.2" y="-19.5" width="28.5" height="39" rx="14.3" stroke-width="3.6"/></g></g><g class="stamp" stroke-width="6"><path d="M108.1 114.2L124.9 156L157.1 183M100.2 203.9L86.2 271.4L50 330.2L72.5 342.2M94.2 205.7L102.1 116L103.1 104.1M102.1 116L86.7 158.3L86.7 200.3M94.2 205.7L129.5 265L146 332L168.5 344"/><g transform="translate(104.8 84.7) rotate(5)"><rect class="sh" x="-14.2" y="-19.5" width="28.5" height="39" rx="14.3" stroke-width="3.6"/></g></g><g class="stamp" stroke-width="6"><path d="M219.3 117.7L203.9 159.9L203.9 201.9M211.4 207.3L254.5 261.2L254 330.2L276.5 342.2M205.4 209.1L213.3 119.5L214.3 107.5M213.3 119.5L230.1 161.2L262.3 188.2M205.4 209.1L184.9 275L146 332L168.5 344"/><g transform="translate(216 88.1) rotate(5)"><rect class="sh" x="-14.2" y="-19.5" width="28.5" height="39" rx="14.3" stroke-width="3.6"/></g></g><g class="rig" stroke-width="6"><path class="rf" d="M250.9 103.8L247.7 148.6L252.1 190.4M254 193.7L264.1 261.9L254 330.2L276.5 342.2"/><path class="rt" stroke-width="21" d="M248 195.5L244.9 105.6"/><path d="M248 195.5L244.9 105.6L244.4 93.6M244.9 105.6L256.5 62.1L258.7 20.1M248 195.5L258.1 263.7L248 332L270.5 344"/><g transform="translate(241.7 74.3) rotate(-8)"><rect class="rh" x="-14.2" y="-19.5" width="28.5" height="39" rx="14.3" stroke-width="3.6"/><path class="rv" stroke-width="3.6" d="M0 -3.9H14.3"/></g><g class="rj"><circle cx="248" cy="195.5" r="4.8"/><circle cx="244.9" cy="105.6" r="4.8"/><circle cx="256.5" cy="62.1" r="4.8"/><circle cx="258.1" cy="263.7" r="4.8"/><circle cx="248" cy="332" r="4.8"/></g><circle class="rk" cx="258.7" cy="20.1" r="4.2"/></g></svg>
+        </figure>
+        <div class="seq-foot">
+          <ol class="captions" role="list">
+            <li><h3>It starts with a sentence.</h3><p>An instruction, in a language someone actually speaks.</p></li>
+            <li><h3>Lost before it's heard.</h3><p>A large share of Indic-script tokens become "unknown".</p></li>
+            <li><h3>So I built a way in.</h3><p>A multilingual text adapter.</p></li>
+            <li><h3>Anticipate, then act.</h3><p>Badminton taught me to anticipate before I act. I want robots that can do the same.</p></li>
+            <li><h3>The whole body answers.</h3><p>Words become whole-body motion.</p></li>
+          </ol>
+          <p class="footnote small">Illustration drawn in code. Not model output or measured data.</p>
+          <div class="rail" aria-hidden="true"><span class="rail-fill"></span><i style="--p:.07"></i><i style="--p:.18"></i><i style="--p:.3"></i><i style="--p:.42"></i><i style="--p:.58"></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pramd" id="pramd">
+    <div class="wrap pramd-grid">
+      <div class="head rv" data-io>
+        <p class="eyebrow">Research in progress. Pragya Motion Diffusion (PraMD).</p>
+        <h2>Motion, from the languages people actually speak.</h2>
+        <p class="lead">Text-to-motion for humanoid whole-body control from Indic-language instructions such as Hindi, a setting with almost no existing embodied-AI training data.</p>
+      </div>
+      <div class="rows">
+        <div class="row"><h3>The failure.</h3><p>Existing text encoders map a large share of Indic-script tokens to "unknown", so the instruction is lost before the model sees it. I diagnosed this failure.</p></div>
+        <div class="row"><h3>The adapter.</h3><p>I built a multilingual text adapter.</p></div>
+        <div class="row"><h3>The data.</h3><p>I built a motion dataset retargeted to the Unitree G1 humanoid, and a multilingual instruction corpus: English across seven tiers, translated into Hindi, Bengali and Telugu, with back-translation checks. <a href="https://github.com/SushOS/IndicVLA" rel="noopener">Corpus code on GitHub</a>.</p></div>
+        <p class="status">A preprint is in preparation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. SleepWalk -->
+<section class="section light" id="sleepwalk" aria-labelledby="sleepwalk-title">
+  <div class="wrap">
+    <div class="sw-top">
+      <div class="head rv" data-io>
+        <p class="eyebrow">Research. SleepWalk. arXiv:2605.10376, May 2026.</p>
+        <h2 id="sleepwalk-title">A benchmark built to break models.</h2>
+        <p class="lead">SleepWalk stress-tests instruction-guided vision-language navigation across three tiers: easy, medium and hard.</p>
+      </div>
+      <figure class="tiers" data-io>
+        <svg viewBox="0 0 680 200" role="img" aria-label="Schematic of three routes of rising difficulty, labelled easy, medium and hard. Illustrative only.">
+          <g>
+            <rect class="room" width="200" height="200" rx="16"/>
+            <rect class="ob" x="124" y="124" width="46" height="46" rx="8"/>
+            <path class="route r1" d="M30 170L170 30"/>
+            <circle class="start" cx="30" cy="170" r="7"/><circle class="goal" cx="170" cy="30" r="11"/>
+          </g>
+          <g transform="translate(240 0)">
+            <rect class="room" width="200" height="200" rx="16"/>
+            <rect class="ob" x="80" y="70" width="50" height="50" rx="8"/>
+            <path class="route r2" d="M30 170L110 150L152 112L170 30"/>
+            <circle class="start" cx="30" cy="170" r="7"/><circle class="goal" cx="170" cy="30" r="11"/>
+          </g>
+          <g transform="translate(480 0)">
+            <rect class="room" width="200" height="200" rx="16"/>
+            <rect class="ob" x="60" y="90" width="40" height="40" rx="8"/>
+            <rect class="ob" x="120" y="40" width="36" height="36" rx="8"/>
+            <path class="route r3" d="M30 170L50 142L96 137M114 130.1L160 100L170 30"/>
+            <rect class="ob" x="96" y="70" width="18" height="90" rx="6"/>
+            <path class="route r3 hid" d="M96 137L105 136L114 130.1"/>
+            <circle class="start" cx="30" cy="170" r="7"/><circle class="goal" cx="170" cy="30" r="11"/>
+          </g>
+        </svg>
+        <p class="tier-labels"><span>Easy</span><span>Medium</span><span>Hard</span></p>
+        <figcaption class="small">Schematic of rising difficulty. Not the benchmark's tier definitions or scenes.</figcaption>
+      </figure>
+    </div>
+
+    <ul class="stats stats-4 rv" data-io role="list">
+      <li class="stat"><p class="num">2,472</p><p class="lab">curated single-scene 3D environments</p></li>
+      <li class="stat"><p class="num">9</p><p class="lab">instructions per scene</p></li>
+      <li class="stat"><p class="num"><span aria-hidden="true">~22,000</span><span class="sr">about 22,000</span></p><p class="lab">instructions in total</p></li>
+      <li class="stat"><p class="num">3</p><p class="lab">frontier vision-language models, evaluated zero-shot</p></li>
+    </ul>
+
+    <div class="sw-body">
+      <div class="sw-built">
+        <h3>What I built.</h3>
+        <p>The tiered instruction-generation pipeline (Qwen3-VL) and the pointwise judge-based evaluation protocol.</p>
+        <ul class="criteria" role="list">
+          <li>Start-location consistency</li>
+          <li>Goal satisfaction</li>
+          <li>Obstacle avoidance</li>
+          <li>Trajectory efficiency</li>
+        </ul>
+      </div>
+      <div class="sw-finding rv" data-io>
+        <p class="pull">Partly right. Never all at once.</p>
+        <p>Spatial coherence, executability and action alignment are achieved only partially, never all at once. Models fail systematically at grounded spatial reasoning under occlusion, interaction constraints and multi-step instructions.</p>
+      </div>
+    </div>
+
+    <div class="sw-print small">
+      <div>
+        <p>"SleepWalk: A Three-Tier Benchmark for Stress-Testing Instruction-Guided Vision-Language Navigation." Niyati Rawal, Sushant Ravva, Shah Alam Abir, Saksham Jain, Aman Chadha, Vinija Jain, Suranjana Trivedy, Amitava Das.</p>
+        <p>Evaluated zero-shot: Qwen3-VL, Gemini Robotics ER-1.5, GPT-5-mini. Scenes reconstructed from MS-COCO-derived descriptions with Hunyuan3D.</p>
+        <p>Research at AIISC (University of South Carolina), advised by Prof. Amitava Das and Aman Chadha.</p>
+      </div>
+      <a class="btn btn-primary" href="https://arxiv.org/abs/2605.10376" rel="noopener">Read on arXiv</a>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Robot -->
+<section class="section dark robot" id="robot" aria-labelledby="robot-title">
+  <div class="wrap">
+    <div class="head rv" data-io>
+      <p class="eyebrow">Skylark Labs, Pune. October 2026 to present.</p>
+      <h2 id="robot-title">Now on a real humanoid.</h2>
+      <p class="lead">At Skylark Labs, I work on a Unitree G1 (EDU) humanoid.</p>
+    </div>
+    <div class="robot-grid">
+      <div class="robot-fig">
+        <svg viewBox="40 0 300 420" aria-hidden="true" focusable="false"><path class="gl" d="M40 404.5H340"/><g class="rig" stroke-width="8"><path class="rf" d="M198 83.6L195.9 143.6L201.8 199.3M198 203.6L211.5 294.6L198 385.6L228 401.6"/><path class="rt" stroke-width="28" d="M190 206L190 86"/><path d="M190 206L190 86L190 70M190 86L192.1 146L201.8 201.1M190 206L203.5 297L190 388L220 404"/><g transform="translate(190 44) rotate(0)"><rect class="rh" x="-19" y="-26" width="38" height="52" rx="19" stroke-width="4.8"/><path class="rv" stroke-width="4.8" d="M0 -5.2H19"/></g><g class="rj"><circle cx="190" cy="206" r="6.4"/><circle cx="190" cy="86" r="6.4"/><circle cx="192.1" cy="146" r="6.4"/><circle cx="203.5" cy="297" r="6.4"/><circle cx="190" cy="388" r="6.4"/></g><circle class="rk" cx="201.8" cy="201.1" r="5.6"/></g><g data-step="1"><circle class="hl" cx="203.5" cy="297" r="10"/><circle class="hl" cx="190" cy="388" r="10"/><path class="ld" d="M222 297H250V388H212M250 342.5H290"/><text x="298" y="347.5">01</text></g><g data-step="2"><circle class="hl" cx="201.8" cy="201.1" r="10"/><rect class="hl" x="166" y="13" width="48" height="62" rx="24"/><path class="ld" d="M218 201.1H264V56H220M264 128.5H290"/><text x="298" y="133.5">02</text></g><g data-step="3"><circle class="hl" cx="190" cy="206" r="10"/><circle class="hl" cx="190" cy="86" r="10"/><rect class="hl" x="171" y="67" width="38" height="158" rx="19"/><path class="ld" d="M168 86H130V206H168M130 146H92"/><text x="84" y="151" text-anchor="end">03</text></g><g data-step="4"><path class="hl hv" d="M190 38.8H209"/><path class="ld dash" d="M217 38.8H290"/><text x="298" y="43.8">04</text></g></svg>
+      </div>
+      <ol class="steps" role="list">
+        <li class="step" data-step="1"><h3>Bring-up.</h3><p>Brought up the Unitree G1 (EDU) humanoid robot.</p></li>
+        <li class="step" data-step="2"><h3>Teleoperation.</h3><p>Built real-time whole-body VR teleoperation with a PICO headset.</p></li>
+        <li class="step" data-step="3"><h3>Learned control.</h3><p>Deployed NVIDIA's SONIC reinforcement-learning policy (GR00T Whole-Body Control) on the real G1 as its learned whole-body controller.</p></li>
+        <li class="step" data-step="4"><h3>Vision, language, action. <span class="tag">In progress</span></h3><p>Integrating the GR00T N1.7 vision-language-action model on this controller, toward a perception-to-reasoning-to-action pipeline.</p></li>
+      </ol>
+    </div>
+    <p class="pull robot-close">Perception. Reasoning. Action. That is where this is heading.</p>
+  </div>
+</section>
+
+<!-- 4. Work -->
+<section class="section light" id="work" aria-labelledby="work-title">
+  <div class="wrap">
+    <div class="head rv" data-io>
+      <p class="eyebrow">ICICI Bank. AI Engineer, Intelligence &amp; Automation. July 2025 to September 2026, Hyderabad.</p>
+      <h2 id="work-title">Built for production.</h2>
+    </div>
+
+    <ul class="stats stats-3 rv" data-io role="list">
+      <li class="stat">
+        <p class="num"><span aria-hidden="true">~2<b>x</b></span><span class="sr">roughly 2 times</span></p>
+        <div class="lab"><p><strong>Lower LLM inference latency.</strong></p><p>KV caching, grouped-query attention and speculative decoding.</p></div>
+      </li>
+      <li class="stat">
+        <p class="num">40,000<b>+</b></p>
+        <div class="lab"><p><strong>Requests served a day.</strong></p><p>ML pipelines on GCP Vertex AI and GKE.</p></div>
+      </li>
+      <li class="stat">
+        <p class="num">+25<b>%</b></p>
+        <div class="lab"><p><strong>Retrieval precision (RAGAS).</strong></p><p>Hybrid sparse and dense retrieval with cross-encoder re-ranking.</p></div>
+      </li>
+    </ul>
+
+    <div class="head rv more" id="experience" data-io>
+      <h3 class="pull">Before that.</h3>
+      <p class="lead">Internships and undergraduate research, 2023 to 2025.</p>
+      <button class="btn btn-ghost viz-toggle" type="button" hidden>Pause animations</button>
+    </div>
+
+    <ul class="feats" role="list">
+      <li class="feat">
+        <div class="feat-text rv" data-io>
+          <h4>Fynd</h4>
+          <p class="eyebrow">ML Research Intern, Computer Vision. May to August 2024, Mumbai.</p>
+          <p class="pull">Every item, counted once.</p>
+          <ul class="feat-lines" role="list">
+            <li>Real-time smart shopping cart perception on YOLOv8.</li>
+            <li>SAHI sliced inference and DeepSORT tracking to stop duplicate counts.</li>
+            <li>Synthetic data with Stable Diffusion inpainting, ControlNet and SAM.</li>
+          </ul>
+          <div class="feat-stat"><p class="num">95%<b>+</b></p><div class="lab"><p><strong>Item recognition accuracy.</strong></p></div></div>
+        </div>
+        <figure class="viz" data-io data-viz="cart">
+          <svg class="viz-svg" viewBox="0 0 480 360" role="img" aria-label="Top-down view of a shopping cart. Three items each get a box and a track ID, and the item count stays at 3 when one item slides." focusable="false"><path class="v-f" d="M90 44L76.6 306M136 44L129.3 306M182 44V306M228 44L234.7 306M274 44L287.4 306M41 96H323M36.2 148H327.8M31.5 200H332.5M26.7 252H337.3"/><path class="v-l" d="M64 44H300A20 20 0 0 1 319.9 62L340 282A22 22 0 0 1 318 306H46A22 22 0 0 1 24 282L44.1 62A20 20 0 0 1 64 44ZM84 306V326H280V306"/><g class="dyn"><path class="v-in dash trail" d="M96 120L148 113.2"/><g class="trk"><g class="v-a it"><circle class="obj" cx="188" cy="108" r="24"/><circle class="v-l" cx="188" cy="108" r="12"/></g><g class="v-a bx"><rect class="v-in" x="156" y="76" width="64" height="64" rx="5"/><rect class="v-fin" x="156" y="54" width="46" height="20" rx="4"/><text class="t-ink" x="179" y="68.5" text-anchor="middle">ID 1</text></g></g><g class="trk"><g class="v-a it"><g transform="rotate(14 256 204)"><rect class="obj" x="222" y="178" width="68" height="52" rx="7"/><path class="v-l" d="M222 204H290"/></g></g><g class="v-a bx"><rect class="v-in" x="210" y="164" width="92" height="80" rx="5"/><rect class="v-fin" x="210" y="142" width="46" height="20" rx="4"/><text class="t-ink" x="233" y="156.5" text-anchor="middle">ID 2</text></g></g><g class="trk"><g class="v-a it"><g transform="rotate(-24 120 236)"><rect class="obj" x="106" y="206" width="28" height="64" rx="10"/><rect class="obj" x="113" y="194" width="14" height="12" rx="3"/></g></g><g class="v-a bx"><rect class="v-in" x="88" y="188" width="66" height="92" rx="5"/><rect class="v-fin" x="88" y="166" width="46" height="20" rx="4"/><text class="t-ink" x="111" y="180.5" text-anchor="middle">ID 3</text></g></g></g><text x="412" y="150" text-anchor="middle">Items</text><text class="t-out big v-a cnt" x="412" y="224" text-anchor="middle">3</text><text class="frm" x="412" y="262" text-anchor="middle">frame 0240</text></svg>
+          <figcaption class="small">Illustration drawn in code. Not real data.</figcaption>
+        </figure>
+      </li>
+      <li class="feat">
+        <div class="feat-text rv" data-io>
+          <h4>Cogniflix AI</h4>
+          <p class="eyebrow">Voice &amp; Generative AI Intern. February to May 2025, remote.</p>
+          <p class="pull">It stops when you speak.</p>
+          <ul class="feat-lines" role="list">
+            <li>A real-time voice AI bot.</li>
+            <li>Emotion detection and interruption handling.</li>
+          </ul>
+          <div class="feat-stat"><p class="num"><span aria-hidden="true">&lt;500<b> ms</b></span><span class="sr">under 500 milliseconds</span></p><div class="lab"><p><strong>End-to-end latency.</strong></p></div></div>
+        </div>
+        <figure class="viz" data-io data-viz="voice">
+          <svg class="viz-svg" viewBox="0 0 480 360" role="img" aria-label="Timeline with a user lane and a bot lane. The bot replies after a gap marked under 500 milliseconds and stops at a line marked interruption." focusable="false"><path class="lane" d="M44 124H436M44 240H436"/><text class="t-in" x="44" y="80">User</text><text class="t-out" x="44" y="196">Bot</text><g class="dyn"><g class="v-fin"><rect class="bar" x="66" y="118.3" width="4" height="11.4" rx="2"/><rect class="bar" x="74" y="106.2" width="4" height="35.5" rx="2"/><rect class="bar" x="82" y="100.5" width="4" height="47" rx="2"/><rect class="bar" x="90" y="100.9" width="4" height="46.3" rx="2"/><rect class="bar" x="98" y="104.4" width="4" height="39.2" rx="2"/><rect class="bar" x="106" y="91.7" width="4" height="64.7" rx="2"/><rect class="bar" x="114" y="97.3" width="4" height="53.5" rx="2"/><rect class="bar" x="122" y="108.3" width="4" height="31.4" rx="2"/><rect class="bar" x="130" y="102.4" width="4" height="43.2" rx="2"/><rect class="bar" x="138" y="98.4" width="4" height="51.1" rx="2"/><rect class="bar" x="146" y="108.5" width="4" height="31.1" rx="2"/><rect class="bar" x="154" y="116.4" width="4" height="15.3" rx="2"/><rect class="bar" x="282" y="116.5" width="4" height="14.9" rx="2"/><rect class="bar" x="290" y="106.2" width="4" height="35.7" rx="2"/><rect class="bar" x="298" y="102.3" width="4" height="43.3" rx="2"/><rect class="bar" x="306" y="106.7" width="4" height="34.5" rx="2"/><rect class="bar" x="314" y="95.8" width="4" height="56.3" rx="2"/><rect class="bar" x="322" y="94.8" width="4" height="58.5" rx="2"/><rect class="bar" x="330" y="100.8" width="4" height="46.5" rx="2"/><rect class="bar" x="338" y="99.7" width="4" height="48.6" rx="2"/><rect class="bar" x="346" y="98.5" width="4" height="50.9" rx="2"/><rect class="bar" x="354" y="103.1" width="4" height="41.9" rx="2"/><rect class="bar" x="362" y="114.4" width="4" height="19.3" rx="2"/><rect class="bar" x="370" y="114.4" width="4" height="19.2" rx="2"/></g><g class="v-fout"><rect class="bar" x="186" y="235.2" width="4" height="9.5" rx="2"/><rect class="bar" x="194" y="228.8" width="4" height="22.4" rx="2"/><rect class="bar" x="202" y="224.5" width="4" height="31" rx="2"/><rect class="bar" x="210" y="222.2" width="4" height="35.6" rx="2"/><rect class="bar" x="218" y="224.3" width="4" height="31.4" rx="2"/><rect class="bar" x="226" y="215.6" width="4" height="48.8" rx="2"/><rect class="bar" x="234" y="215.6" width="4" height="48.8" rx="2"/><rect class="bar" x="242" y="224.4" width="4" height="31.2" rx="2"/><rect class="bar" x="250" y="216.1" width="4" height="47.8" rx="2"/><rect class="bar" x="258" y="209.5" width="4" height="61.1" rx="2"/><rect class="bar" x="266" y="214.8" width="4" height="50.5" rx="2"/><rect class="bar" x="274" y="219.3" width="4" height="41.5" rx="2"/><rect class="bar" x="402" y="233.5" width="4" height="12.9" rx="2"/><rect class="bar" x="410" y="224.4" width="4" height="31.3" rx="2"/><rect class="bar" x="418" y="223" width="4" height="34" rx="2"/><rect class="bar" x="426" y="225.5" width="4" height="29.1" rx="2"/><rect class="bar" x="434" y="215.2" width="4" height="49.5" rx="2"/></g><g class="cue" data-x="160"><path class="v-on" d="M160 185V197M160 191H184M184 185V197"/><text class="t-on" x="172" y="176" text-anchor="middle">&lt;500 ms</text></g><g class="cue" data-x="280"><path class="v-in dash" d="M280 92V272"/><text class="t-on" x="280" y="80" text-anchor="middle">interruption</text></g><g class="cue" data-x="282"><g class="v-fout gh"><rect x="282" y="209.7" width="4" height="60.6" rx="2"/><rect x="290" y="228.2" width="4" height="23.7" rx="2"/><rect x="298" y="222" width="4" height="35.9" rx="2"/><rect x="306" y="216.8" width="4" height="46.4" rx="2"/><rect x="314" y="217.3" width="4" height="45.4" rx="2"/><rect x="322" y="220.6" width="4" height="38.7" rx="2"/><rect x="330" y="223.9" width="4" height="32.1" rx="2"/><rect x="338" y="223.7" width="4" height="32.6" rx="2"/><rect x="346" y="226.8" width="4" height="26.5" rx="2"/><rect x="354" y="235.8" width="4" height="8.5" rx="2"/></g></g><g class="cue" data-x="376"><path class="v-on" d="M376 185V197M376 191H400M400 185V197"/></g></g><path class="v-l ph" d="M36 60V300"/></svg>
+          <figcaption class="small">Illustration drawn in code. Not real data.</figcaption>
+        </figure>
+      </li>
+      <li class="feat">
+        <div class="feat-text rv" data-io>
+          <h4>TurboML</h4>
+          <p class="eyebrow">Software Development Intern. May to June 2024, remote.</p>
+          <p class="pull">Search by meaning.</p>
+          <ul class="feat-lines" role="list">
+            <li>A semantic search pipeline for an AI documentation assistant.</li>
+            <li>Streaming feature engineering for demand forecasting.</li>
+          </ul>
+        </div>
+        <figure class="viz" data-io data-viz="search">
+          <svg class="viz-svg" viewBox="0 0 480 360" role="img" aria-label="A query lands among scattered points; the four nearest are picked out and listed, nearest first." focusable="false"><g class="doc"><circle cx="175.4" cy="185.8" r="4"/><circle cx="101.7" cy="226.9" r="4"/><circle cx="188.2" cy="262.9" r="4"/><circle cx="104.4" cy="155.7" r="4"/><circle cx="277.2" cy="234.1" r="4"/><circle cx="36.5" cy="257.7" r="4"/><circle cx="235.1" cy="133" r="4"/><circle cx="267.3" cy="184.7" r="4"/><circle cx="253.1" cy="214.8" r="4"/><circle cx="267.8" cy="147.2" r="4"/><circle cx="108.7" cy="316.5" r="4"/><circle cx="49.7" cy="167" r="4"/><circle cx="252.4" cy="273.3" r="4"/><circle cx="232.7" cy="296.4" r="4"/><circle cx="259.3" cy="113" r="4"/><circle cx="296.7" cy="307.7" r="4"/><circle cx="43.7" cy="301.5" r="4"/><circle cx="84.7" cy="106.1" r="4"/><circle cx="38.6" cy="130.8" r="4"/><circle cx="296" cy="143.1" r="4"/><circle cx="76" cy="292.7" r="4"/><circle cx="115.4" cy="103.1" r="4"/><circle cx="51.4" cy="219.5" r="4"/><circle cx="148.8" cy="313.5" r="4"/><circle cx="150.4" cy="113.5" r="4"/><circle cx="261.7" cy="322.3" r="4"/><circle cx="199.1" cy="124.7" r="4"/><circle cx="184.1" cy="100.9" r="4"/><circle cx="221.3" cy="107.5" r="4"/><circle cx="287.8" cy="105.3" r="4"/><circle cx="280.2" cy="266.6" r="4"/><circle cx="199.7" cy="311.5" r="4"/><circle cx="68.2" cy="145.3" r="4"/><circle cx="222.2" cy="326.4" r="4"/><circle cx="78.7" cy="324.1" r="4"/><circle cx="53.2" cy="108" r="4"/><circle cx="236.5" cy="170" r="4"/><circle cx="297.5" cy="187.4" r="4"/></g><g class="dyn"><path class="v-in dash hint" d="M122 74Q164 113 150 204"/><circle class="v-in thin v-a ring" cx="150" cy="214" r="84"/><path class="v-l lnk" d="M150 214L175.4 185.8"/><path class="v-l lnk" d="M150 214L101.7 226.9"/><path class="v-l lnk" d="M150 214L188.2 262.9"/><path class="v-l lnk" d="M150 214L104.4 155.7"/><circle class="v-fout v-a hit" cx="175.4" cy="185.8" r="5.5"/><circle class="v-fout v-a hit" cx="101.7" cy="226.9" r="5.5"/><circle class="v-fout v-a hit" cx="188.2" cy="262.9" r="5.5"/><circle class="v-fout v-a hit" cx="104.4" cy="155.7" r="5.5"/><circle class="v-fin v-a qd" cx="150" cy="214" r="6.5"/><g class="v-a chip"><rect class="v-in" x="28" y="36" width="96" height="32" rx="16"/><text class="t-in" x="76" y="57.5" text-anchor="middle">query</text></g><text class="hdr" x="332" y="86">nearest first</text><g class="vr top"><text x="332" y="131.5">1</text><rect class="ln1" x="380" y="118" width="72" height="5" rx="2.5"/><rect class="ln2" x="380" y="130" width="50" height="5" rx="2.5"/></g><g class="vr"><text x="332" y="179.5">2</text><rect class="ln1" x="380" y="166" width="64" height="5" rx="2.5"/><rect class="ln2" x="380" y="178" width="40" height="5" rx="2.5"/></g><g class="vr"><text x="332" y="227.5">3</text><rect class="ln1" x="380" y="214" width="72" height="5" rx="2.5"/><rect class="ln2" x="380" y="226" width="28" height="5" rx="2.5"/></g><g class="vr"><text x="332" y="275.5">4</text><rect class="ln1" x="380" y="262" width="56" height="5" rx="2.5"/><rect class="ln2" x="380" y="274" width="44" height="5" rx="2.5"/></g><circle class="v-fout bul" cx="362" cy="126" r="6" data-dx="-186.6" data-dy="59.8"/><circle class="v-fout bul" cx="362" cy="174" r="6" data-dx="-260.3" data-dy="52.9"/><circle class="v-fout bul" cx="362" cy="222" r="6" data-dx="-173.8" data-dy="40.9"/><circle class="v-fout bul" cx="362" cy="270" r="6" data-dx="-257.6" data-dy="-114.3"/></g></svg>
+          <figcaption class="small">Illustration drawn in code. Not real data.</figcaption>
+        </figure>
+      </li>
+      <li class="feat">
+        <div class="feat-text rv" data-io>
+          <h4>INCOIS, Ministry of Earth Sciences</h4>
+          <p class="eyebrow">Research Intern. May to July 2023, Hyderabad.</p>
+          <p class="pull">The sea, 24 months ahead.</p>
+          <ul class="feat-lines" role="list">
+            <li>24-month sea-surface-temperature forecasting.</li>
+            <li>Particle-swarm tuning of the LSTM model.</li>
+          </ul>
+          <div class="feat-stat"><p class="num">14.86<b>%</b></p><div class="lab"><p><strong>LSTM improvement from particle-swarm tuning.</strong></p></div></div>
+        </div>
+        <figure class="viz" data-io data-viz="series">
+          <svg class="viz-svg" viewBox="0 0 480 360" role="img" aria-label="A line of observed values followed by a dashed forecast spanning 24 months." focusable="false"><defs><clipPath id="xp-co"><rect class="cr" x="36" y="0" width="216" height="360"/></clipPath><clipPath id="xp-cf"><rect class="cr" x="252" y="0" width="196" height="360"/></clipPath></defs><path class="v-f" d="M44 112H452M44 172H452M44 232H452"/><path class="v-l" d="M44 292H452"/><text class="t-in" x="44" y="56">Observed</text><g class="dyn"><text class="t-out fl" x="444" y="56" text-anchor="end">Forecast</text><path class="v-l dash now" d="M252 72V292"/><path class="v-l tk" d="M260 292v5"/><path class="v-l tk" d="M268 292v5"/><path class="v-l tk" d="M276 292v5"/><path class="v-l tk" d="M284 292v5"/><path class="v-l tk" d="M292 292v5"/><path class="v-l tk" d="M300 292v5"/><path class="v-l tk" d="M308 292v5"/><path class="v-l tk" d="M316 292v5"/><path class="v-l tk" d="M324 292v5"/><path class="v-l tk" d="M332 292v5"/><path class="v-l tk" d="M340 292v5"/><path class="v-l tk" d="M348 292v9"/><path class="v-l tk" d="M356 292v5"/><path class="v-l tk" d="M364 292v5"/><path class="v-l tk" d="M372 292v5"/><path class="v-l tk" d="M380 292v5"/><path class="v-l tk" d="M388 292v5"/><path class="v-l tk" d="M396 292v5"/><path class="v-l tk" d="M404 292v5"/><path class="v-l tk" d="M412 292v5"/><path class="v-l tk" d="M420 292v5"/><path class="v-l tk" d="M428 292v5"/><path class="v-l tk" d="M436 292v5"/><path class="v-l tk" d="M444 292v9"/><g class="hz"><path class="v-l" d="M252 312H444M252 307V317M444 307V317"/><text x="348" y="338" text-anchor="middle">24 months</text></g><polyline class="v-in obs" clip-path="url(#xp-co)" points="44,120 48,119.4 52,116.4 56,114.2 60,113.8 64,123.7 68,138.6 72,147.5 76,160 80,174.2 84,197.6 88,207.6 92,218.9 96,223.3 100,236.8 104,234 108,229.1 112,215.4 116,210.9 120,197.1 124,179.9 128,160.1 132,148.9 136,140.2 140,126.2 144,116.1 148,111 152,118 156,116.9 160,122.9 164,128.9 168,150.9 172,162.9 176,178.5 180,188.9 184,210.8 188,222.4 192,229.1 196,228.4 200,232.1 204,231.2 208,219.8 212,205.6 216,191.7 220,184.3 224,165.2 228,149.7 232,132.7 236,129.5 240,118.2 244,113.1 248,111.4 252,116.2"/><polyline class="v-out dash-f fc" clip-path="url(#xp-cf)" points="252,116.2 256,123.8 260,134.7 264,148.1 268,163.2 272,178.9 276,194.1 280,207.7 284,219 288,227.1 292,231.4 296,231.6 300,227.8 304,220.2 308,209.3 312,195.9 316,180.8 320,165.1 324,149.9 328,136.3 332,125 336,116.9 340,112.6 344,112.4 348,116.2 352,123.8 356,134.7 360,148.1 364,163.2 368,178.9 372,194.1 376,207.7 380,219 384,227.1 388,231.4 392,231.6 396,227.8 400,220.2 404,209.3 408,195.9 412,180.8 416,165.1 420,149.9 424,136.3 428,125 432,116.9 436,112.6 440,112.4 444,116.2"/><circle class="v-fin tipo" cx="252" cy="116.2" r="4.5"/><circle class="v-fout tipf" cx="444" cy="116.2" r="4.5"/></g></svg>
+          <figcaption class="small">Illustration drawn in code. Not real data.</figcaption>
+        </figure>
+      </li>
+      <li class="feat">
+        <div class="feat-text rv" data-io>
+          <h4>IIT Jodhpur</h4>
+          <p class="eyebrow">Undergraduate Research Assistant, generative models, with Prof. Angshuman Paul. July 2023 to April 2024.</p>
+          <p class="pull">Three latent spaces, disentangled.</p>
+          <ul class="feat-lines" role="list">
+            <li>A RealNVP normalising flow with three disentangled latent spaces.</li>
+            <li>A comparative study of GANs, VAEs, diffusion and flows for super-resolution.</li>
+          </ul>
+        </div>
+        <figure class="viz" data-io data-viz="latent">
+          <svg class="viz-svg" viewBox="0 0 480 360" role="img" aria-label="Three sliders, z1, z2 and z3, each changing one property of a single shape." focusable="false"><path class="v-l" d="M226 112C252 112 246 180 272 180M226 180H272M226 248C252 248 246 180 272 180"/><rect class="v-l" x="272" y="94" width="172" height="172" rx="20"/><g class="vr"><text class="t-in" x="52" y="92">z1</text><path class="v-l" d="M52 112H212"/><rect class="v-fin v-al fill" x="52" y="110.5" width="99.2" height="3" rx="1.5"/><circle class="v-fin kn" cx="151.2" cy="112" r="9"/></g><g class="vr"><text class="t-in" x="52" y="160">z2</text><path class="v-l" d="M52 180H212"/><rect class="v-fin v-al fill" x="52" y="178.5" width="60.8" height="3" rx="1.5"/><circle class="v-fin kn" cx="112.8" cy="180" r="9"/></g><g class="vr"><text class="t-in" x="52" y="228">z3</text><path class="v-l" d="M52 248H212"/><rect class="v-fin v-al fill" x="52" y="246.5" width="88" height="3" rx="1.5"/><circle class="v-fin kn" cx="140" cy="248" r="9"/></g><g class="v-a gly"><rect class="v-fout gf" x="320" y="142" width="76" height="76" rx="14" opacity="0.5"/><rect class="v-out" x="320" y="142" width="76" height="76" rx="14"/><circle class="v-out hole" cx="378" cy="160" r="6"/></g></svg>
+          <figcaption class="small">Illustration drawn in code. Not real data.</figcaption>
+        </figure>
+      </li>
+    </ul>
+
+    <h3 class="pull more">More builds.</h3>
+
+    <ul class="bento" role="list">
+      <li class="b6">
+        <article class="tile tile-ink tile-link">
+          <svg class="glyph" viewBox="0 0 200 104" aria-hidden="true" focusable="false">
+            <rect class="g-line" x="1" y="33" width="74" height="38" rx="19"/>
+            <path class="g-in" d="M20 43V61"/>
+            <path class="g-line" d="M79 52H100"/>
+            <g class="g-cell"><rect x="104" y="4" width="28" height="28" rx="6"/><rect x="138" y="4" width="28" height="28" rx="6"/><rect x="172" y="4" width="27" height="28" rx="6"/><rect x="104" y="38" width="28" height="28" rx="6"/><rect x="172" y="38" width="27" height="28" rx="6"/><rect x="104" y="72" width="28" height="28" rx="6"/><rect x="138" y="72" width="28" height="28" rx="6"/><rect x="172" y="72" width="27" height="28" rx="6"/></g>
+            <rect class="g-out" x="138" y="38" width="28" height="28" rx="6"/>
+          </svg>
+          <h4>VisionAlign</h4>
+          <p>Contextual text-to-image retrieval, built with CLIP, InstructBLIP and FAISS.</p>
+          <a class="tile-a" href="https://github.com/SushOS/Content-Based-Image-Search" rel="noopener">View code on GitHub<span class="sr">: VisionAlign</span></a>
+        </article>
+      </li>
+      <li class="b6">
+        <article class="tile tile-ink tile-link">
+          <svg class="glyph" viewBox="0 0 200 104" aria-hidden="true" focusable="false">
+            <path class="g-in" d="M4 45V59M14 37V67M24 27V77M34 39V65M44 21V83M54 33V71M64 42V62M74 30V74M84 44V60"/>
+            <path class="g-line" d="M92 52H110"/>
+            <rect class="g-line" x="114" y="9" width="85" height="86" rx="18"/>
+            <rect class="g-line" x="128" y="23" width="57" height="58" rx="12"/>
+            <rect class="g-out" x="142" y="37" width="29" height="30" rx="7"/>
+          </svg>
+          <h4>MSCLAP</h4>
+          <p class="tile-stat">Up to 14x</p>
+          <p class="tile-lab">lower latency over 2,000 ESC-50 clips.</p>
+          <p>Audio-language search with CLAP, an HTSAT-Swin Transformer and Matryoshka Representation Learning.</p>
+          <a class="tile-a" href="https://github.com/SushOS/Query-Music-Search" rel="noopener">View code on GitHub<span class="sr">: MSCLAP</span></a>
+        </article>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- 5. Badminton -->
+<section class="section dark" id="badminton" aria-labelledby="badminton-title">
+  <div class="wrap">
+    <div class="bd-grid">
+      <div class="head rv" data-io>
+        <p class="eyebrow">Off the page.</p>
+        <h2 id="badminton-title">Anticipate. Then act.</h2>
+        <p class="lead">National-level badminton player, representing Maharashtra. The sport taught me to anticipate before I act. I want to build robots that can do the same.</p>
+      </div>
+      <svg class="court" viewBox="-30 -30 1400 670" role="img" aria-label="Badminton court seen from above. The player reaches the predicted landing point before the shuttle arrives.">
+        <g class="c-lines">
+          <rect width="1340" height="610"/>
+          <path d="M472 0V610M868 0V610M76 0V610M1264 0V610M0 46H1340M0 564H1340M0 305H472M868 305H1340"/>
+        </g>
+        <path class="c-net" d="M670 -20V630"/>
+        <circle class="c-opp" cx="250" cy="420" r="16"/>
+        <path class="c-pred" d="M250 420Q700 250 1130 170"/>
+        <circle class="c-ring" cx="1130" cy="170" r="26"/>
+        <g class="c-player" transform="translate(1100 196)"><circle r="16"/><path d="M-22 0H-36"/></g>
+        <g class="c-shuttle" transform="translate(820.3 238.7) rotate(-14.4) scale(1.54)"><path d="M-6 0L-24 -9M-6 0H-26M-6 0L-24 9"/><circle r="8"/></g>
+      </svg>
+    </div>
+    <ul class="honours" role="list">
+      <li><p class="h-a">National level</p><p class="h-b">Representing Maharashtra</p></li>
+      <li><p class="h-a">Gold medal</p><p class="h-b">National School Games, 2017–18</p></li>
+      <li><p class="h-a">Captain</p><p class="h-b">IIT Jodhpur badminton team, 2024</p></li>
+      <li><p class="h-a">Two bronze medals</p><p class="h-b">56th and 57th Inter-IIT Sports Meet, 2023 and 2024</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 6. Specs -->
+<section class="section light" id="specs" aria-labelledby="specs-title">
+  <div class="wrap">
+    <div class="head rv" data-io>
+      <h2 id="specs-title">The short version.</h2>
+    </div>
+    <dl class="specs">
+      <div><dt>Now</dt><dd>Machine Learning &amp; Robotics Engineer, Humanoid Robotics, Skylark Labs. October 2026 to present, Pune.</dd></div>
+      <div><dt>Research</dt><dd>AI Research Intern, Embodied AI &amp; Spatial Reasoning, AIISC (University of South Carolina). July 2025 to present, remote. Advisors: Prof. Amitava Das and Aman Chadha.</dd></div>
+      <div><dt>Published</dt><dd><a href="https://arxiv.org/abs/2605.10376" rel="noopener">SleepWalk, arXiv:2605.10376</a>, May 2026.</dd></div>
+      <div><dt>In progress</dt><dd>Pragya Motion Diffusion (PraMD). A preprint is in preparation.</dd></div>
+      <div><dt>Robot</dt><dd>Unitree G1 (EDU): bring-up, PICO VR teleoperation, SONIC whole-body controller.</dd></div>
+      <div><dt>Before</dt><dd>AI Engineer, Intelligence &amp; Automation, ICICI Bank. July 2025 to September 2026, Hyderabad.</dd></div>
+      <div><dt>Earlier</dt><dd>Voice AI at Cogniflix AI, computer vision at Fynd, semantic search at TurboML, sea-surface-temperature forecasting at INCOIS, and generative-model research at IIT Jodhpur. 2023 to 2025.</dd></div>
+      <div><dt>Education</dt><dd>B.Tech., Computer Science and Engineering, Indian Institute of Technology Jodhpur, 2021 to 2025. Entered in Materials Engineering and earned a competitive transfer into Computer Science after the first year. INSPIRE Scholarship, Government of India.</dd></div>
+      <div><dt>Based in</dt><dd>India (Pune / Mumbai).</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- 7. Contact -->
+<section class="dark contact" id="contact" aria-labelledby="contact-title">
+  <div class="wrap contact-body">
+    <div class="head rv" data-io>
+      <h2 id="contact-title">Write to me.</h2>
+      <p class="lead">I want general-purpose robots (humanoids, drones, autonomous vehicles) that follow instructions in the languages people actually speak, across the world. If you are building toward that, I would like to hear from you.</p>
+    </div>
+    <p><a class="mail" href="mailto:sushant.ravva@gmail.com">sushant.ravva@gmail.com</a></p>
+    <p class="btns">
+      <a class="btn btn-ghost" href="https://github.com/SushOS" rel="noopener">GitHub</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/sushant-ravva-40a3b0225/" rel="noopener">LinkedIn</a>
+    </p>
+  </div>
+  <div class="ground wrap"><svg class="fig-k4" viewBox="28 0 100 452" aria-hidden="true" focusable="false"><g class="rig" stroke-width="8"><path class="rf" d="M73.8 127.7L69.6 187.5L75.5 243.2M78 247.6L91.5 338.6L78 429.6L108 445.6"/><path class="rt" stroke-width="28" d="M70 250L65.8 130.1"/><path d="M70 250L65.8 130.1L65.3 114.1M65.8 130.1L81.3 72.1L84.3 16.2M70 250L83.5 341L70 432L100 448"/><g transform="translate(61.6 88.3) rotate(-8)"><rect class="rh" x="-19" y="-26" width="38" height="52" rx="19" stroke-width="4.8"/><path class="rv" stroke-width="4.8" d="M0 -5.2H19"/></g><g class="rj"><circle cx="70" cy="250" r="6.4"/><circle cx="65.8" cy="130.1" r="6.4"/><circle cx="81.3" cy="72.1" r="6.4"/><circle cx="83.5" cy="341" r="6.4"/><circle cx="70" cy="432" r="6.4"/></g><circle class="rk" cx="84.3" cy="16.2" r="5.6"/></g></svg></div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap small">
+    <p>Sushant Ravva. Machine Learning &amp; Robotics Engineer, Humanoid Robotics, Skylark Labs. India (Pune / Mumbai).</p>
+    <p>Every visual on this page is drawn in code. No trackers. No external requests.</p>
+  </div>
+</footer>
+</body>
+</html>
