@@ -234,20 +234,31 @@
     <div class="head rv" data-io>
       <p class="eyebrow">Skylark Labs, Pune. October 2026 to present.</p>
       <h2 id="robot-title">Now on a real humanoid.</h2>
-      <p class="lead">At Skylark Labs, I work on a Unitree G1 (EDU) humanoid.</p>
+      <p class="lead">At Skylark Labs, I work on a 29-joint Unitree G1 (EDU) humanoid with dexterous hands.</p>
     </div>
     <div class="robot-grid">
       <div class="robot-fig">
         <svg viewBox="40 0 300 420" aria-hidden="true" focusable="false"><path class="gl" d="M40 404.5H340"/><g class="rig" stroke-width="8"><path class="rf" d="M198 83.6L195.9 143.6L201.8 199.3M198 203.6L211.5 294.6L198 385.6L228 401.6"/><path class="rt" stroke-width="28" d="M190 206L190 86"/><path d="M190 206L190 86L190 70M190 86L192.1 146L201.8 201.1M190 206L203.5 297L190 388L220 404"/><g transform="translate(190 44) rotate(0)"><rect class="rh" x="-19" y="-26" width="38" height="52" rx="19" stroke-width="4.8"/><path class="rv" stroke-width="4.8" d="M0 -5.2H19"/></g><g class="rj"><circle cx="190" cy="206" r="6.4"/><circle cx="190" cy="86" r="6.4"/><circle cx="192.1" cy="146" r="6.4"/><circle cx="203.5" cy="297" r="6.4"/><circle cx="190" cy="388" r="6.4"/></g><circle class="rk" cx="201.8" cy="201.1" r="5.6"/></g><g data-step="1"><circle class="hl" cx="203.5" cy="297" r="10"/><circle class="hl" cx="190" cy="388" r="10"/><path class="ld" d="M222 297H250V388H212M250 342.5H290"/><text x="298" y="347.5">01</text></g><g data-step="2"><circle class="hl" cx="201.8" cy="201.1" r="10"/><rect class="hl" x="166" y="13" width="48" height="62" rx="24"/><path class="ld" d="M218 201.1H264V56H220M264 128.5H290"/><text x="298" y="133.5">02</text></g><g data-step="3"><circle class="hl" cx="190" cy="206" r="10"/><circle class="hl" cx="190" cy="86" r="10"/><rect class="hl" x="171" y="67" width="38" height="158" rx="19"/><path class="ld" d="M168 86H130V206H168M130 146H92"/><text x="84" y="151" text-anchor="end">03</text></g><g data-step="4"><path class="hl hv" d="M190 38.8H209"/><path class="ld dash" d="M217 38.8H290"/><text x="298" y="43.8">04</text></g></svg>
       </div>
       <ol class="steps" role="list">
-        <li class="step" data-step="1"><h3>Bring-up.</h3><p>Brought up the Unitree G1 (EDU) humanoid robot.</p></li>
-        <li class="step" data-step="2"><h3>Teleoperation.</h3><p>Built real-time whole-body VR teleoperation with a PICO headset.</p></li>
-        <li class="step" data-step="3"><h3>Learned control.</h3><p>Deployed NVIDIA's SONIC reinforcement-learning policy (GR00T Whole-Body Control) on the real G1 as its learned whole-body controller.</p></li>
+        <li class="step" data-step="1"><h3>Bring-up.</h3><p>Connected a laptop to the robot's two onboard computers and its BrainCo Revo2 hands, across two networks, with the robot in a safety frame.</p></li>
+        <li class="step" data-step="2"><h3>Teleoperation.</h3><p>The arms and hands follow mine in VR. A PICO headset tracks 25 points on each hand. Inverse kinematics solves 14 arm joints 30 times a second, and retargeting maps my fingers onto the robot's.</p></li>
+        <li class="step" data-step="3"><h3>Learned control.</h3><p>Ran NVIDIA's SONIC reinforcement-learning policy (GR00T Whole-Body Control) on the real G1, on a safety gantry: one learned controller for all 29 joints, steered from the keyboard.</p></li>
         <li class="step" data-step="4"><h3>Vision, language, action. <span class="tag">In progress</span></h3><p>Integrating the GR00T N1.7 vision-language-action model on this controller, toward a perception-to-reasoning-to-action pipeline.</p></li>
       </ol>
     </div>
-    <p class="pull robot-close">Perception. Reasoning. Action. That is where this is heading.</p>
+    <div class="head rv more" data-io>
+      <h3 class="pull">Fifty decisions a second.</h3>
+      <p class="lead">I traced the controller from key press to motor. A planner sketches the next two seconds of motion. A policy turns it into 29 joint targets every 20 milliseconds.</p>
+    </div>
+    <ul class="stats stats-4 rv" data-io role="list">
+      <li class="stat"><p class="num">29</p><p class="lab">joints under one learned policy: 12 leg, 3 waist, 14 arm</p></li>
+      <li class="stat"><p class="num">50<b> Hz</b></p><p class="lab">policy rate, with motor commands re-sent at 500 Hz</p></li>
+      <li class="stat"><p class="num">25</p><p class="lab">points tracked on each hand, mirrored by the arms at 30 Hz</p></li>
+      <li class="stat"><p class="num">0</p><p class="lab">cameras in the loop. The policy reads 994 numbers a tick, and none is an image.</p></li>
+    </ul>
+    <p class="small robot-print">SONIC is NVIDIA's open whole-body controller. Teleoperation uses Unitree's open xr_teleoperate stack with a PICO 4 Ultra headset. Figures come from the public code and my own run logs.</p>
+    <p class="pull robot-close">It can move. It cannot see yet. Perception, reasoning, action: that is where this is heading.</p>
   </div>
 </section>
 
@@ -441,7 +452,7 @@
       <div><dt>Research</dt><dd>AI Research Intern, Embodied AI &amp; Spatial Reasoning, AIISC (University of South Carolina). July 2025 to present, remote. Advisors: Prof. Amitava Das and Aman Chadha.</dd></div>
       <div><dt>Published</dt><dd><a href="https://arxiv.org/abs/2605.10376" rel="noopener">SleepWalk, arXiv:2605.10376</a>, May 2026.</dd></div>
       <div><dt>In progress</dt><dd>Pragya Motion Diffusion (PraMD). A preprint is in preparation.</dd></div>
-      <div><dt>Robot</dt><dd>Unitree G1 (EDU): bring-up, PICO VR teleoperation, SONIC whole-body controller.</dd></div>
+      <div><dt>Robot</dt><dd>Unitree G1 (EDU) with BrainCo Revo2 hands: bring-up, VR teleoperation of arms and hands, SONIC whole-body controller on the real robot.</dd></div>
       <div><dt>Before</dt><dd>AI Engineer, Intelligence &amp; Automation, ICICI Bank. July 2025 to September 2026, Hyderabad.</dd></div>
       <div><dt>Earlier</dt><dd>Voice AI at Cogniflix AI, computer vision at Fynd, semantic search at TurboML, sea-surface-temperature forecasting at INCOIS, and generative-model research at IIT Jodhpur. 2023 to 2025.</dd></div>
       <div><dt>Education</dt><dd>B.Tech., Computer Science and Engineering, Indian Institute of Technology Jodhpur, 2021 to 2025. Entered in Materials Engineering and earned a competitive transfer into Computer Science after the first year. INSPIRE Scholarship, Government of India.</dd></div>
