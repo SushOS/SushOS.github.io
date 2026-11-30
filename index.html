@@ -242,8 +242,8 @@
       </div>
       <ol class="steps" role="list">
         <li class="step" data-step="1"><h3>Bring-up.</h3><p>Connected a laptop to the robot's two onboard computers and its BrainCo Revo2 hands, across two networks, with the robot in a safety frame.</p></li>
-        <li class="step" data-step="2"><h3>Teleoperation.</h3><p>The arms and hands follow mine in VR. A PICO headset tracks 25 points on each hand. Inverse kinematics solves 14 arm joints 30 times a second, and retargeting maps my fingers onto the robot's.</p></li>
-        <li class="step" data-step="3"><h3>Learned control.</h3><p>Ran NVIDIA's SONIC reinforcement-learning policy (GR00T Whole-Body Control) on the real G1, on a safety gantry: one learned controller for all 29 joints, steered from the keyboard.</p></li>
+        <li class="step" data-step="2"><h3>Teleoperation.</h3><p>First the arms and hands: a PICO headset tracks 25 points on each hand, inverse kinematics solves 14 arm joints 30 times a second, and retargeting maps my fingers onto the robot's. Then the whole body, from the headset and motion trackers.</p></li>
+        <li class="step" data-step="3"><h3>Learned control.</h3><p>Ran NVIDIA's SONIC reinforcement-learning policy (GR00T Whole-Body Control) on the real G1, on a safety gantry: one learned controller for all 29 joints. A program I wrote steers its motion planner. It walked and turned the real robot for ten minutes.</p></li>
         <li class="step" data-step="4"><h3>Vision, language, action. <span class="tag">In progress</span></h3><p>Integrating the GR00T N1.7 vision-language-action model on this controller, toward a perception-to-reasoning-to-action pipeline.</p></li>
       </ol>
     </div>
@@ -255,7 +255,7 @@
       <li class="stat"><p class="num">29</p><p class="lab">joints under one learned policy: 12 leg, 3 waist, 14 arm</p></li>
       <li class="stat"><p class="num">50<b> Hz</b></p><p class="lab">policy rate, with motor commands re-sent at 500 Hz</p></li>
       <li class="stat"><p class="num">25</p><p class="lab">points tracked on each hand, mirrored by the arms at 30 Hz</p></li>
-      <li class="stat"><p class="num">0</p><p class="lab">cameras in the loop. The policy reads 994 numbers a tick, and none is an image.</p></li>
+      <li class="stat"><p class="num">0</p><p class="lab">cameras in the loop. The policy reads 994 numbers a tick, and none is an image. A scripted one-metre walk in simulation covered 0.78 metres.</p></li>
     </ul>
     <p class="small robot-print">SONIC is NVIDIA's open whole-body controller. Teleoperation uses Unitree's open xr_teleoperate stack with a PICO 4 Ultra headset. Figures come from the public code and my own run logs.</p>
     <p class="pull robot-close">It can move. It cannot see yet. Perception, reasoning, action: that is where this is heading.</p>
@@ -452,7 +452,7 @@
       <div><dt>Research</dt><dd>AI Research Intern, Embodied AI &amp; Spatial Reasoning, AIISC (University of South Carolina). July 2025 to present, remote. Advisors: Prof. Amitava Das and Aman Chadha.</dd></div>
       <div><dt>Published</dt><dd><a href="https://arxiv.org/abs/2605.10376" rel="noopener">SleepWalk, arXiv:2605.10376</a>, May 2026.</dd></div>
       <div><dt>In progress</dt><dd>Pragya Motion Diffusion (PraMD). A preprint is in preparation.</dd></div>
-      <div><dt>Robot</dt><dd>Unitree G1 (EDU) with BrainCo Revo2 hands: bring-up, VR teleoperation of arms and hands, SONIC whole-body controller on the real robot.</dd></div>
+      <div><dt>Robot</dt><dd>Unitree G1 (EDU) with BrainCo Revo2 hands: bring-up, VR teleoperation (arms and hands, then whole body), SONIC whole-body controller on the real robot, a program that steers its planner.</dd></div>
       <div><dt>Before</dt><dd>AI Engineer, Intelligence &amp; Automation, ICICI Bank. July 2025 to September 2026, Hyderabad.</dd></div>
       <div><dt>Earlier</dt><dd>Voice AI at Cogniflix AI, computer vision at Fynd, semantic search at TurboML, sea-surface-temperature forecasting at INCOIS, and generative-model research at IIT Jodhpur. 2023 to 2025.</dd></div>
       <div><dt>Education</dt><dd>B.Tech., Computer Science and Engineering, Indian Institute of Technology Jodhpur, 2021 to 2025. Entered in Materials Engineering and earned a competitive transfer into Computer Science after the first year. INSPIRE Scholarship, Government of India.</dd></div>
