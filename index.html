@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sushant Ravva. Language in, motion out.</title>
-<meta name="description" content="Sushant Ravva builds robots that understand people: embodied AI research, a Unitree G1 humanoid on real hardware, and production machine learning at scale.">
+<title>Sushant Ravva. Robotics and computer vision.</title>
+<meta name="description" content="Sushant Ravva builds perception and control for real robots: a Unitree G1 humanoid on real hardware, computer vision research, and production machine learning at scale.">
 <meta name="author" content="Sushant Ravva">
 <meta name="theme-color" content="#0A0A0C">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Sushant Ravva. Language in, motion out.">
-<meta property="og:description" content="Robots that understand people: embodied AI research, a Unitree G1 humanoid on real hardware, and production machine learning at scale.">
+<meta property="og:title" content="Sushant Ravva. Robotics and computer vision.">
+<meta property="og:description" content="Perception and control for real robots: a Unitree G1 humanoid on real hardware, computer vision research, and production machine learning at scale.">
 <meta property="og:site_name" content="Sushant Ravva">
 <meta property="og:locale" content="en_IN">
 <meta property="profile:first_name" content="Sushant">
@@ -67,7 +67,6 @@
   <nav class="nav" aria-label="Sections">
     <a class="nav-name" href="#top">Sushant Ravva</a>
     <ul class="nav-links" role="list">
-      <li><a href="#motion">Motion</a></li>
       <li><a href="#sleepwalk">Benchmark</a></li>
       <li><a href="#robot">Robot</a></li>
       <li><a href="#work">Work</a></li>
@@ -77,7 +76,6 @@
     <details class="menu">
       <summary>Menu</summary>
       <ul role="list">
-        <li><a href="#motion">Motion</a></li>
         <li><a href="#sleepwalk">Benchmark</a></li>
         <li><a href="#robot">Robot</a></li>
         <li><a href="#work">Work</a></li>
@@ -89,7 +87,7 @@
 
 <main id="main" tabindex="-1">
 
-<!-- 1. The film: hero, pinned sequence, PraMD facts -->
+<!-- 1. The film: hero and pinned sequence -->
 <section class="film" id="top" aria-labelledby="hero-title">
   <span id="motion" class="film-anchor"></span>
   <div class="track">
@@ -99,13 +97,13 @@
       <div class="hero">
         <div class="hero-text">
           <p class="eyebrow">Sushant Ravva</p>
-          <h1 id="hero-title"><span>Language in.</span> <span>Motion out.</span></h1>
-          <p class="lead">I build robots that understand people.</p>
+          <h1 id="hero-title"><span>Built to see.</span> <span>Built to move.</span></h1>
+          <p class="lead">I build perception and control for real robots.</p>
         </div>
         <div class="hero-cta">
-          <p class="role small">Machine Learning &amp; Robotics Engineer, Humanoid Robotics, Skylark Labs. Computer vision, embodied AI, robotics. Based in India.</p>
+          <p class="role small">Machine Learning &amp; Robotics Engineer, Humanoid Robotics, Skylark Labs. Computer vision, robotics, generative AI. Based in India.</p>
           <p class="btns">
-            <a class="btn btn-primary" href="#motion">Give it an instruction</a>
+            <a class="btn btn-primary" href="#motion">See it move</a>
             <a class="btn btn-ghost" href="https://arxiv.org/abs/2605.10376" rel="noopener">Read the SleepWalk paper</a>
           </p>
         </div>
@@ -113,23 +111,23 @@
       </div>
 
       <div class="seq">
-        <a class="skip-seq" href="#pramd">Skip the sequence</a>
+        <a class="skip-seq" href="#sleepwalk">Skip the sequence</a>
         <div class="seq-head">
-          <h2 class="seq-title">From a sentence to a stride.</h2>
-          <p class="sentence" lang="hi"><span class="w j" data-g="1">दो</span> <span class="w tw" data-g="1"><span class="wt">कदम</span><span class="unk" aria-hidden="true"><i>unknown</i></span></span> <span class="w tw j" data-g="2"><span class="wt">आगे</span><span class="unk" aria-hidden="true"><i>unknown</i></span></span> <span class="w tw" data-g="2"><span class="wt">बढ़ो,</span><span class="unk" aria-hidden="true"><i>unknown</i></span></span> <span class="w" data-g="3">फिर</span> <span class="w tw j" data-g="4"><span class="wt">दायाँ</span><span class="unk" aria-hidden="true"><i>unknown</i></span></span> <span class="w j" data-g="4">हाथ</span> <span class="w tw" data-g="4"><span class="wt">उठाओ।</span><span class="unk" aria-hidden="true"><i>unknown</i></span></span></p>
+          <h2 class="seq-title">From a command to a stride.</h2>
+          <p class="sentence en"><span class="w j" data-g="1">Two</span> <span class="w" data-g="1">steps</span> <span class="w j" data-g="2">straight</span> <span class="w" data-g="2">ahead,</span> <span class="w" data-g="3">then</span> <span class="w j" data-g="4">raise</span> <span class="w j" data-g="4">one</span> <span class="w" data-g="4">hand.</span></p>
           <span class="sweep" aria-hidden="true"></span>
-          <p class="gloss">"Take two steps forward, then raise your right hand."</p>
+          <p class="gloss">One command. Twenty-nine joints.</p>
         </div>
         <figure class="poster">
           <svg viewBox="0 0 310 372" aria-hidden="true" focusable="false"><path class="gl" d="M0 344.5H340"/><path class="ex" d="M38 344H270.5M146 344V350M140 350H168.5M248 344V350M242 350H270.5M256.9 191.8L258.2 191.7L262.1 191.1L268.2 189.9L276.1 187.5L285.5 183.6L295.6 177.7L305.8 169.6L315.3 159.1L323.4 146.4L329.3 131.9L332.6 116.1L332.8 99.9L330.1 84L324.6 69.2L316.8 56.1L307.6 45.1L297.5 36.4L287.5 30L278.1 25.5L270.2 22.7L264 21.1L260.1 20.4L258.7 20.1"/><circle class="ex" cx="248" cy="354.5" r="3.6"/><g class="stamp" stroke-width="6"><path d="M50 103.7L48.4 148.7L52.8 190.4M50 193.7L60.1 261.9L50 330.2L72.5 342.2M44 195.5L44 105.5L44 93.5M44 105.5L45.6 150.5L52.9 191.8M44 195.5L54.1 263.7L44 332L66.5 344"/><g transform="translate(44 74) rotate(0)"><rect class="sh" x="-14.2" y="-19.5" width="28.5" height="39" rx="14.3" stroke-width="3.6"/></g></g><g class="stamp" stroke-width="6"><path d="M108.1 114.2L124.9 156L157.1 183M100.2 203.9L86.2 271.4L50 330.2L72.5 342.2M94.2 205.7L102.1 116L103.1 104.1M102.1 116L86.7 158.3L86.7 200.3M94.2 205.7L129.5 265L146 332L168.5 344"/><g transform="translate(104.8 84.7) rotate(5)"><rect class="sh" x="-14.2" y="-19.5" width="28.5" height="39" rx="14.3" stroke-width="3.6"/></g></g><g class="stamp" stroke-width="6"><path d="M219.3 117.7L203.9 159.9L203.9 201.9M211.4 207.3L254.5 261.2L254 330.2L276.5 342.2M205.4 209.1L213.3 119.5L214.3 107.5M213.3 119.5L230.1 161.2L262.3 188.2M205.4 209.1L184.9 275L146 332L168.5 344"/><g transform="translate(216 88.1) rotate(5)"><rect class="sh" x="-14.2" y="-19.5" width="28.5" height="39" rx="14.3" stroke-width="3.6"/></g></g><g class="rig" stroke-width="6"><path class="rf" d="M250.9 103.8L247.7 148.6L252.1 190.4M254 193.7L264.1 261.9L254 330.2L276.5 342.2"/><path class="rt" stroke-width="21" d="M248 195.5L244.9 105.6"/><path d="M248 195.5L244.9 105.6L244.4 93.6M244.9 105.6L256.5 62.1L258.7 20.1M248 195.5L258.1 263.7L248 332L270.5 344"/><g transform="translate(241.7 74.3) rotate(-8)"><rect class="rh" x="-14.2" y="-19.5" width="28.5" height="39" rx="14.3" stroke-width="3.6"/><path class="rv" stroke-width="3.6" d="M0 -3.9H14.3"/></g><g class="rj"><circle cx="248" cy="195.5" r="4.8"/><circle cx="244.9" cy="105.6" r="4.8"/><circle cx="256.5" cy="62.1" r="4.8"/><circle cx="258.1" cy="263.7" r="4.8"/><circle cx="248" cy="332" r="4.8"/></g><circle class="rk" cx="258.7" cy="20.1" r="4.2"/></g></svg>
         </figure>
         <div class="seq-foot">
           <ol class="captions" role="list">
-            <li><h3>It starts with a sentence.</h3><p>An instruction, in a language someone actually speaks.</p></li>
-            <li><h3>Lost before it's heard.</h3><p>A large share of Indic-script tokens become "unknown".</p></li>
-            <li><h3>So I built a way in.</h3><p>A multilingual text adapter.</p></li>
+            <li><h3>It starts with a command.</h3><p>From a headset, a keyboard or a program.</p></li>
+            <li><h3>Nothing moves yet.</h3><p>The controller first reads the robot: 29 joints and its sense of balance.</p></li>
+            <li><h3>Then it plans.</h3><p>A planner sketches the next two seconds of motion.</p></li>
             <li><h3>Anticipate, then act.</h3><p>Badminton taught me to anticipate before I act. I want robots that can do the same.</p></li>
-            <li><h3>The whole body answers.</h3><p>Words become whole-body motion.</p></li>
+            <li><h3>The whole body answers.</h3><p>One learned controller moves all 29 joints, fifty times a second.</p></li>
           </ol>
           <p class="footnote small">Illustration drawn in code. Not model output or measured data.</p>
           <div class="rail" aria-hidden="true"><span class="rail-fill"></span><i style="--p:.07"></i><i style="--p:.18"></i><i style="--p:.3"></i><i style="--p:.42"></i><i style="--p:.58"></i></div>
@@ -138,21 +136,6 @@
     </div>
   </div>
 
-  <div class="pramd" id="pramd">
-    <div class="wrap pramd-grid">
-      <div class="head rv" data-io>
-        <p class="eyebrow">Research in progress. Pragya Motion Diffusion (PraMD).</p>
-        <h2>Motion, from the languages people actually speak.</h2>
-        <p class="lead">Text-to-motion for humanoid whole-body control from Indic-language instructions such as Hindi, a setting with almost no existing embodied-AI training data.</p>
-      </div>
-      <div class="rows">
-        <div class="row"><h3>The failure.</h3><p>Existing text encoders map a large share of Indic-script tokens to "unknown", so the instruction is lost before the model sees it. I diagnosed this failure.</p></div>
-        <div class="row"><h3>The adapter.</h3><p>I built a multilingual text adapter.</p></div>
-        <div class="row"><h3>The data.</h3><p>I built a motion dataset retargeted to the Unitree G1 humanoid, and a multilingual instruction corpus: English across seven tiers, translated into Hindi, Bengali and Telugu, with back-translation checks. <a href="https://github.com/SushOS/IndicVLA" rel="noopener">Corpus code on GitHub</a>.</p></div>
-        <p class="status">A preprint is in preparation.</p>
-      </div>
-    </div>
-  </div>
 </section>
 
 <!-- 2. SleepWalk -->
@@ -215,6 +198,11 @@
         <p class="pull">Partly right. Never all at once.</p>
         <p>Spatial coherence, executability and action alignment are achieved only partially, never all at once. Models fail systematically at grounded spatial reasoning under occlusion, interaction constraints and multi-step instructions.</p>
       </div>
+    </div>
+
+    <div class="sw-more rv" id="pramd" data-io>
+      <h3>Also in progress: Pragya Motion Diffusion.</h3>
+      <p>Text-to-motion for humanoids from Indic-language instructions. I found that an existing generator's text encoder maps a large share of Indic-script tokens to "unknown", built a multilingual adapter on the frozen model, and prepared motion data retargeted to the Unitree G1. A preprint is in preparation. <a href="https://github.com/SushOS/IndicVLA" rel="noopener">Corpus code on GitHub</a>.</p>
     </div>
 
     <div class="sw-print small">
@@ -466,7 +454,7 @@
   <div class="wrap contact-body">
     <div class="head rv" data-io>
       <h2 id="contact-title">Write to me.</h2>
-      <p class="lead">I want general-purpose robots (humanoids, drones, autonomous vehicles) that follow instructions in the languages people actually speak, across the world. If you are building toward that, I would like to hear from you.</p>
+      <p class="lead">I want general-purpose robots (humanoids, drones, autonomous vehicles) that see, understand and act in the real world. If you are building toward that, I would like to hear from you.</p>
     </div>
     <p><a class="mail" href="mailto:sushant.ravva@gmail.com">sushant.ravva@gmail.com</a></p>
     <p class="btns">

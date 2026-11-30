@@ -359,6 +359,10 @@ html.motion .footnote { order: 3; font-size: 0.8125rem; opacity: 0; }
 .criteria li, .feat-lines li { padding-block: var(--s3); border-top: 1px solid var(--line); }
 .criteria li { font-weight: 500; }
 .sw-finding p + p { margin-top: var(--s5); color: var(--fg2); max-width: 60ch; }
+.sentence.en { font-family: var(--font); letter-spacing: -0.02em; word-spacing: normal; line-height: 1.2; }
+.sw-more { margin-top: var(--s9); padding-top: var(--s6); border-top: 1px solid var(--line); }
+.sw-more p { margin-top: var(--s3); color: var(--fg2); max-width: 68ch; }
+.sw-more a { color: var(--fg); }
 .sw-print { display: grid; gap: var(--s6); place-items: start; margin-top: var(--s9); padding-top: var(--s6); border-top: 1px solid var(--line); }
 .sw-print p { max-width: 84ch; }
 .sw-print p + p { margin-top: var(--s3); }
