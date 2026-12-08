@@ -76,7 +76,7 @@ h3, .tile h4, .feat h4 { font-size: var(--fs-h3); font-weight: 600; letter-spaci
 
 .wrap { width: min(100% - 2 * var(--gutter), 1200px); margin-inline: auto; }
 .section { padding-block: var(--pad); }
-section, .pramd, #experience { scroll-margin-top: var(--nav-h); }
+section, .pragya, #experience { scroll-margin-top: var(--nav-h); }
 /* Focus Not Obscured (WCAG 2.4.11): a link scrolled into view by the keyboard stops clear of the sticky bar.
    Set on the links, not as scroll-padding on html, which would scroll the page whenever a link in the bar takes focus. */
 main a { scroll-margin: calc(var(--nav-h) + 16px) 0 16px; }
@@ -311,16 +311,16 @@ html.motion .footnote { order: 3; font-size: 0.8125rem; opacity: 0; }
   html.motion .rail i { left: -3px; top: calc(var(--p) * 100%); width: 8px; height: 1px; }
 }
 
-/* ---------- PraMD facts ---------- */
-.pramd { padding-block: var(--pad); border-top: 1px solid var(--line); }
-.pramd-grid { display: grid; gap: var(--s8) var(--gap); }
+/* ---------- Pragya Motion Diffusion facts ---------- */
+.pragya { padding-block: var(--pad); border-top: 1px solid var(--line); }
+.pragya-grid { display: grid; gap: var(--s8) var(--gap); }
 .row { padding-block: var(--s5); border-top: 1px solid var(--line); }
 .row p { margin-top: var(--s2); color: var(--fg2); max-width: 60ch; }
 .status { padding-top: var(--s5); border-top: 1px solid var(--line); font-size: var(--fs-h3); font-weight: 600; letter-spacing: -0.015em; line-height: 1.2; }
 @media (min-width: 900px) {
-  .pramd-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
-  .pramd .head { grid-column: 1 / 7; }
-  .pramd .rows { grid-column: 8 / 13; align-self: end; }
+  .pragya-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .pragya .head { grid-column: 1 / 7; }
+  .pragya .rows { grid-column: 8 / 13; align-self: end; }
 }
 
 /* ---------- Stat callouts ---------- */
